@@ -1,5 +1,8 @@
 # WifiDrop
 
+[![Download for macOS](https://img.shields.io/badge/Download-macOS%20DMG-blue?logo=apple)](https://github.com/chinmayjoshi03/WifiDrop/releases/latest/download/WifiDrop.dmg)
+[![Download for Android](https://img.shields.io/badge/Download-Android%20APK-green?logo=android)](https://github.com/chinmayjoshi03/WifiDrop/releases/latest/download/WifiDrop.apk)
+
 Send files between your Mac and your Android phone over Wi‑Fi — **byte‑for‑byte identical**
 (no recompression, original name, format and size), fast, with no cloud and no internet needed.
 
@@ -9,6 +12,13 @@ Send files between your Mac and your Android phone over Wi‑Fi — **byte‑for
 - Every transfer is verified with SHA‑256 on both ends; a mismatch is reported as a failure.
 
 Both devices must be on the **same Wi‑Fi network**.
+
+## Install (pre-built)
+
+| Platform | Download | Notes |
+|---|---|---|
+| macOS 13+ | [WifiDrop.dmg](https://github.com/chinmayjoshi03/WifiDrop/releases/latest/download/WifiDrop.dmg) | Open the DMG, drag WifiDrop to Applications. First launch: allow **local network** access and **incoming connections**. |
+| Android 10+ | [WifiDrop.apk](https://github.com/chinmayjoshi03/WifiDrop/releases/latest/download/WifiDrop.apk) | Enable *Install from unknown sources* in Settings (or tap the APK in your browser's Downloads). |
 
 ## Build & run
 
