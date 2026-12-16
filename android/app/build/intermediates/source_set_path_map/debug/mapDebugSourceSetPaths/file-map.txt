@@ -1,0 +1,7 @@
+app.wifidrop.app-pngs-0 /Users/chinmay/CodeBase/WifiDrop/android/app/build/generated/res/pngs/debug
+app.wifidrop.app-resValues-1 /Users/chinmay/CodeBase/WifiDrop/android/app/build/generated/res/resValues/debug
+app.wifidrop.app-packageDebugResources-2 /Users/chinmay/CodeBase/WifiDrop/android/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+app.wifidrop.app-packageDebugResources-3 /Users/chinmay/CodeBase/WifiDrop/android/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+app.wifidrop.app-debug-4 /Users/chinmay/CodeBase/WifiDrop/android/app/build/intermediates/merged_res/debug/mergeDebugResources
+app.wifidrop.app-debug-5 /Users/chinmay/CodeBase/WifiDrop/android/app/src/debug/res
+app.wifidrop.app-main-6 /Users/chinmay/CodeBase/WifiDrop/android/app/src/main/res

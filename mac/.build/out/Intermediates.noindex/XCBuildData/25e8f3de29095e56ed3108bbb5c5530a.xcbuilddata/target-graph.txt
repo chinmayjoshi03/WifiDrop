@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'AllExcludingTests' in project 'Aggregate'
+➜ Explicit dependency on target 'WifiDrop-product' in project 'WifiDrop'
+Target 'WifiDrop-product' in project 'WifiDrop' (no dependencies)

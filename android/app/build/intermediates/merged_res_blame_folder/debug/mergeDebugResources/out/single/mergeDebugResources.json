@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "app.wifidrop.app-debug-4:/drawable_ic_launcher.xml.flat",
+        "source": "app.wifidrop.app-main-6:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "app.wifidrop.app-debug-4:/drawable_ic_stat.xml.flat",
+        "source": "app.wifidrop.app-main-6:/drawable/ic_stat.xml"
+    }
+]

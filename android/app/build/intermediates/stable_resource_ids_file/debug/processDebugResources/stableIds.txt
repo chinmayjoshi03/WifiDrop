@@ -1,0 +1,2 @@
+app.wifidrop:drawable/ic_stat = 0x7f010001
+app.wifidrop:drawable/ic_launcher = 0x7f010000
