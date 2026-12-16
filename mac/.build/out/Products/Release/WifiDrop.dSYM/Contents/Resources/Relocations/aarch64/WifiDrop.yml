@@ -1,6 +1,6 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Products/Release/WifiDrop'
+binary-path:     '/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Products/Release/WifiDrop'
 relocations:
   - { offset: 0xB013B, size: 0x8, addend: 0x0, symName: '_$s8WifiDrop8TransferCMU', symObjAddr: 0x16E0, symBinAddr: 0x100002D08, symSize: 0x8 }
   - { offset: 0xB014F, size: 0x8, addend: 0x0, symName: '_$s8WifiDrop8TransferCMr', symObjAddr: 0x16FC, symBinAddr: 0x100002D24, symSize: 0x178 }

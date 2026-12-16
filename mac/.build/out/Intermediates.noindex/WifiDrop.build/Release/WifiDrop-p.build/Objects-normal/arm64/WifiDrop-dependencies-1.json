@@ -2,719 +2,719 @@
   {
     "isFramework" : true,
     "moduleName" : "Accessibility",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-BD8TPWWSJ9LB.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-3KU1QDCAXEGTA.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "AppKit",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-1BH2Z76D1LFTX.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-3Q1XXCENBWYXH.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "ColorSync",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-1BS4GPTDKNVA0.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-AWEA5ZYE2RAU.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "Combine",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Combine-3P9I89AHSJDN.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Combine-2LMJDFTL58CL3.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "CoreAudio",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-TFA1QEI7T5SJ.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-3SHN3LUUIMH11.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "CoreData",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-3RD6R3JHIEHK6.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-1Y4XDMY4FQOJD.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "CoreFoundation",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-2IUZG8YY54KGE.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-UDG8O7EHRFWL.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "CoreGraphics",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-2A7BR2YIDRYZR.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-2UGXA26WO2O2R.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "CoreImage",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-3DA5F1PIUONKM.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-2LG4P4LVW28X6.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "CoreMedia",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-6PBQOPQCPUQW.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-2IKIBULG3TB2C.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "CoreText",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-1W65EZPDENFAR.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-26XET2CWHEEMS.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "CoreTransferable",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-32H28MHJNQ0KY.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-1J52DQPOA35XY.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "CoreVideo",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-2UVG3MPB4EU6E.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-2FNH5YOEU18WR.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "CryptoKit",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CryptoKit-1JTQ9JWLNU22A.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CryptoKit-2AMKU5G5I87WB.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Darwin",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-2BRPZY3I77B4C.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-1GUE4VXR85FON.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "DataDetection",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-34MD3GQPR9A2O.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-3F7U084KG6PQ1.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "DeveloperToolsSupport",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-27YK6H3YYNT4D.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-3OC97IQNIUENZ.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Dispatch",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-3A18NF16HE5BV.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-D3293I6UF2LV.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Distributed",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Distributed-3PD9YICIC8CJ2.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Distributed-W9YNH18KWXXA.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "Foundation",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-24WV2N9U86Y8Z.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-2WTVT4HKTUYQ4.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "IOKit",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-3UG31CICFNYXG.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-377EJ0OHGIQCO.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "ImageIO",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-EKDFVV21A969.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-1QMKA20VDX8IV.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "LocalAuthentication",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/LocalAuthentication-C0Y196RQ3UJS.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/LocalAuthentication-2GRN4GAQ8HUVE.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Metal",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-1P7TBYRGHAQRZ.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-W3C1MYH5VG9Y.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "Network",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Network-1JSD6P0TO41CR.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Network-1OYVI8WY3G3UK.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "OSLog",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-GBJ3J1BK6A5C.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-RN9L3NEHIU8V.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "ObjectiveC",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-1IJNDYS7XTJUC.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-2RPKQZ1NN2WP4.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Observation",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Observation-DUM5YOYPYIYY.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Observation-32QJ4ZAG55MPS.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "QuartzCore",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-O41M5I6LCCJ.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-1UV2MAGAP8P4.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Spatial",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-MRA4YJMXBUDD.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-ZT1TNZ70Y3CZ.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Swift",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Swift-13TKMQIOU49ZB.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Swift-1D9R51JJZ07SL.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "SwiftUI",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-MPBINWSMTO84.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-1HBFFMIO949SE.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "SwiftUICore",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-7BS4IJTR8ML2.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-1WNXIWISCVD88.swiftmodule"
   },
   {
     "isFramework" : true,
     "moduleName" : "Symbols",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-WT4R22UMLKEN.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-23P3Z37ZGI9BC.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "Synchronization",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Synchronization-337EKEN7LLYIO.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Synchronization-5C586224V6OU.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "System",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/System-27CIWM7K82J5R.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/System-3L203ZR9VUGO6.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "UniformTypeIdentifiers",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-1THDMCL9ODKUR.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-2TDERP5XDWHPQ.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "XPC",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-39RMEOP0CX4MB.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-3O8714HOREAGE.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_Builtin_float",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-1DFFG384E8GAR.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-DBYYSPOL8ZDU.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_Concurrency",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Concurrency-259NR2CHNRV24.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Concurrency-163T20YY738P6.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation1",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-2N6GON6IMABBU.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-1ZRA8TMUV05DP.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation2",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-22B30GDD3FW1Y.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-20IYUN272N8LQ.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation3",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-BO4831JIDDDO.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-1LAKJD9CLFWY9.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "_StringProcessing",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_StringProcessing-XY4DY9A3SPEM.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_StringProcessing-13S8ZTMK8NF1P.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "os",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/os-2Q3HB4JUUIHT7.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/os-IT55EOG9CWJB.swiftmodule"
   },
   {
     "isFramework" : false,
     "moduleName" : "simd",
-    "modulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/simd-EYUYPTDR93QR.swiftmodule"
+    "modulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/simd-3KR93H6QUOIJG.swiftmodule"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Accessibility.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-BV8R4CK86SH4RY8AU4BRLOEP8.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Accessibility-BYN4B1Y1T0PPYPE4VRTWU7IRX.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Accessibility"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/AppKit.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-5A6U3UQBZ3ETCPAT5MV2ASCGN.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/AppKit-DJOJDL1JAE2KGNPG666Y0HMSX.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "AppKit"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/ApplicationServices.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ApplicationServices-4B2MUWCMVBHR4ZIP85LSQBVE8.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ApplicationServices-432AZLJT0NJ0BDGYVZ17NHZFQ.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "ApplicationServices"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CFNetwork.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CFNetwork-D7947COS8V8FEELF2IVVUIZ2E.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CFNetwork-9IURFV3H5QBW94FFS262Y8AIJ.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CFNetwork"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/cups.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CUPS-5KX3T6732W6CWQBQEH5SBVORG.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CUPS-F44BN5IQPXS7KSQB7OXBV533V.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CUPS"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/ColorSync.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-V30TIE9B6A5VZ4AIOOYUNTO4.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-5L84A0HVHHEXI2066RT92GN9P.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "ColorSync"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreAudio.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-6CQ7CAL94H3J84464XJRIQXT7.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-9D64OIKDNCEIUXYSZVHKJ87QZ.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreAudio"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreAudioTypes.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudioTypes-C1PXUW9MNYNZI0R7VIJRITKEF.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudioTypes-2482N70YTABLA85ANEOG0Z7SV.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreAudioTypes"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreData.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-3122R5OOER08REAKXVIMVI7YR.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreData-2V74929AFXBQ8CR7XB4ZBLF47.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreData"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreFoundation.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-EXQM0QA4PHHBW5Y3IZHC1JTLX.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-2IWLZCVDL3RXB8XHV73TEJZO6.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreFoundation"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreGraphics.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-1GVM6IVTFQKAIHZNQJQ90G7A1.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-B6VNMM7K4VBVNZ0UCQ86WSDRY.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreGraphics"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreImage.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-9KFFY35BV2DG2BC1UEOZR0QPA.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-5B8VIS0RX8K6RZTJ1VHUVSKK6.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreImage"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreMedia.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-1XJSNQNC2FVL6116OR8FRNVL.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-5NNWHPKTUE6MOLFP22N5EFB0O.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreMedia"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreServices.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreServices-AVYVVE4OS3EZOTVTYK9PIP37P.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreServices-AGD8H6PTH13YN96XHD081WY35.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreServices"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreText.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-6C95GA0DRNMXEV27L0NACW8MW.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-60EZTSUZ26HFHP820YD33IIN5.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreText"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreTransferable.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-4G80LIHYFTKSYA5GLAK46OGED.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreTransferable-20PRA43YM80SWS07K8Z45IF58.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreTransferable"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/CoreVideo.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-8NQMBYBD48SUFN7T4DSTYM3SL.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-A7VQDT0JBDL7UKUPD23XZ92IE.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "CoreVideo"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/Darwin.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-3EL0TL1EO5Z1RAM0TBEH9TZUQ.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-3C0PK776IM99UI7Y857DH67BY.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Darwin"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/DataDetection.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-5Q3WQ9H71W0Z96PNTCFGEQTBR.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/DataDetection-28MFU23606MTM6U8558203YOR.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "DataDetection"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/DeveloperToolsSupport.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-5TLPBPA6FEBEEF0YRHD7BO3RY.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/DeveloperToolsSupport-AR3DDDHJ28IKHEGF3107YSC0J.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "DeveloperToolsSupport"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/DiskArbitration.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/DiskArbitration-79KQH1GYDJIAJEQRIR9KSTEEJ.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/DiskArbitration-6IYT9LT2R12CQ2SNVOEJDDTKK.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "DiskArbitration"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/dispatch.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-1QVPNL79ND2OSC4H5RSVNJZJ7.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-2539JA5U1U1WLQU7VJT9M4N80.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Dispatch"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Foundation.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-313BIB02IFA9AXM6LUYWU07O1.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-KN45YW6OHU2IE681FQ37XWS2.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Foundation"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/IOKit.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-D4X34VL361WULWRCV40KSWOQM.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-5KVQXN9B3UIRY7J1Y05XTKHJG.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "IOKit"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/IOSurface.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/IOSurface-DL6A1IRA6EPBDAYZWDORFQF6R.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/IOSurface-3NZCO032D26ABAU0WR6B5FRKZ.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "IOSurface"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/ImageIO.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-2ORUVZG2T8Z8S4C9BWFREZVJ0.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-8AZ8UPG90E9EFIZ69OY19UCLA.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "ImageIO"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/LocalAuthentication.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/LocalAuthentication-678QMOZT62LEXAAT72VHPZWMS.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/LocalAuthentication-EUMOIK2PH51S2OVDMTSYMEBS.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "LocalAuthentication"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinBasic.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/MachO-8MZ798G5IN6EN7LF74T68YP7U.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/MachO-5N2DSPHM5YSNTY59INP25J2Q2.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "MachO"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Metal.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-BM7Q66BW2R714FUBH2DNYJRU6.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-1QDHVNDKML0UUT3CVF7KO1V26.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Metal"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Network.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Network-AAB51BSHHUL6J1SZ7OU3CTZ73.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Network-BOCPCZFE5LV4G4ZJDL6E0IWEU.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Network"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/OSLog.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-AF34PG1ZYBQ7108V1CRCJFOH.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/OSLog-5O0LY0GQTLESZ0HVC7SVXNG8J.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "OSLog"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/ObjectiveC.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-4AOVR1IU9J0GYQ0FNX5E1S6F.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-BLAP6LE13EAATE5Y5EGGSZH5C.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "ObjectiveC"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/OpenGL.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/OpenGL-BLW3BDG5BCX66QRTW5VJKFY2P.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/OpenGL-16W1HD713NVZH4RTHBE8NK376.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "OpenGL"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/QuartzCore.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-CVPF2SYXV22AAOLMVOMNSRMRE.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-8JWRYKE2GZKWZ84EUA7V3GWC2.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "QuartzCore"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Security.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Security-9YIT9IOMUAIYMUHGL25I0MB2E.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Security-T410YEUZ5RIXB2MF6DOH1LGQ.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Security"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/Spatial\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-22ZFNYIIRHVZ86X7UU3B2FFWU.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Spatial-F3GPL5I68AT8RCQTU0RX67BV6.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Spatial"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftShims-B0MND14WFH9K8K3R3QDE94I5F.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftShims-3ED8FD4E7TMULPTSDSBGUKKRI.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "SwiftShims"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/SwiftUI.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-C6L5MW4WDUQC24BEGCAJE788D.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUI-BW7CCJWKKRWX0CU9UXLEV7XI7.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "SwiftUI"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/SwiftUICore.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-5HC6GRCL1NQRT3GCWRO0LS2CW.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftUICore-7IJU3UMDKDQDU52VA9JY8A0IN.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "SwiftUICore"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/Symbols.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-CHHV3L5T06JNI8ZX8RXCEB8YQ.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/Symbols-D529OYJO5K2GKF8OQKXEQRXHX.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "Symbols"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/UniformTypeIdentifiers.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-E2TBDTVTMNFGLGEEN04HTZY54.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-8EAA4VJ2E9QO020M4TKCGOLO3.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "UniformTypeIdentifiers"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/System\/Library\/Frameworks\/UserNotifications.framework\/Modules\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/UserNotifications-CJM7C5G7WZ9X6CTQHD34P8S81.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/UserNotifications-8P5ZQCXO3EILPV4F9KIL92I6S.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "UserNotifications"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/xpc.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-A4WW26OQCCZP4N4Q26I5K60YL.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-4KIZ7FCY8ZN8PLDT4VZ6APHXW.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "XPC"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation1.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_AvailabilityInternal-BNCGVYK1G319E8L3G9QO4VRUW.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_AvailabilityInternal-FGKKAIU305GYAN59Z18WQ3Y5.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_AvailabilityInternal"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-DEF7UM476LYWQG5C1NCRAWYOD.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-6RN3JW3RSQJJIK1LQMVOASVAZ.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_float"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_intrinsics-3HRAKY1YOGGQS5OV6KEIHKCMC.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_intrinsics-3HJ1RCSVUPKG0OQ73AAB8WDP.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_intrinsics"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_inttypes-5U5I239QD0RZZR0IHNJ6BUKFL.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_inttypes-43IC1PWIMUBG5U2M1ZBYZEWRX.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_inttypes"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_limits-V4IU528PBSZ4PHV89FMTFSNQ.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_limits-2GWSW33H7MS6MJM90OT1JIHLA.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_limits"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdarg-67OR6QDP53IJXKD751NIXZA08.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdarg-2J2QU1FRDOHG3LW0BM0MLOK2B.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_stdarg"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdatomic-C3R0ZZ3JBVBNYJGH34CCHCWEW.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdatomic-F41GE2Z75DDGRLHMGLSU4IJ7N.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_stdatomic"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdbool-45O31M32LIM8X6Y2RS71Q4MV2.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdbool-7XNATH2N8K4J2PIXWO3LOVTMM.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_stdbool"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stddef-6FHELB6C4HUB7V5BP768H30SI.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stddef-94S86O3DVO0QGLWKYN3VX2YPO.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_stddef"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdint-K78JMC7ZFHMLVMJ3SAHOW1SK.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdint-5ZIC53VH256ZENWLLGCBYJTE2.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_stdint"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_tgmath-F4NCHBFT1LFU21S433GLSI8ZB.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_tgmath-74BZ5ZKAOGCIKAL0RFAH1WCLW.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_Builtin_tgmath"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation1.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-4QVE1AKY9SSGJP1DIILSPKBJD.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-9MR7NH81HTR71MVR4SU5KFUKX.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation1"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation2.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-8U70A3G1JBUUL2QRN8I8TUNKQ.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-61CFWO1FU0CHPH1MTUGXBDJR6.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation2"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation3.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-ECZ1KMDG8CSHLKBUWSGA6V71A.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-5OIPG8QMIQT0JHRQ2WTJNCKB8.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_DarwinFoundation3"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/lib\/swift\/shims\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_SwiftConcurrencyShims-54XQKMVTUQFSZ3OJTLQL9FOPG.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/_SwiftConcurrencyShims-5I9INQOT2MDBC33P7F9ZU8P1Y.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "_SwiftConcurrencyShims"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/dnssd.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/dnssd-DV2Z50RIT5DP0J89BEHW4FT7J.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/dnssd-L4W06UZONHAOIDM73I8DJ4EX.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "dnssd"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/launch.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/launch-1S4Z9ON7ON0X3XM4R6012MHX6.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/launch-94D18N5O4FDSM4MZHW9Y3KSJQ.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "launch"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/libDER\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/libDER-5TYCXIVF98TBVG4KQ6WQ044VU.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/libDER-E0AHA9RMGQ55CGH6CPOIE1C5B.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "libDER"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/libkern.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/libkern-5CLNN8RE2651O0GUQUGHIJNW4.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/libkern-5HS5A6HJF452BT8CAHVRH679K.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "libkern"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/os-D67KXSX7CIC15WIOACF7W0N75.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/os-1E20TDAAI161WYY4GIDI53PHE.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "os"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/os_object-8WS6RLC0H1YPU4XBV0SXYO65R.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/os_object-8ZPPUGZFHYI4D93WSGYSDGLBA.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "os_object"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/os.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/os_workgroup-4O37DR12FH3T9A5HH1FYQRIQA.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/os_workgroup-DZ1SKVR91FEQL5G6OYC83ZJVV.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "os_workgroup"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ptrauth-3IW6UZCJG2F0GPJ4OXU2RTJD1.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ptrauth-18U4CDV77TQLTMGY9KI7A0FOE.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "ptrauth"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/usr\/lib\/clang\/21\/include\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ptrcheck-2KU7U1SWRNHDPCNJUVZTW1XSJ.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/ptrcheck-3LTJMEMTX3QZ5HP5JVB45BY1.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "ptrcheck"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/simd\/module.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/simd-2U2R250R6MEVODOXWSA7VUOQE.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/simd-9VRF001SEUT7JSOK1LG9Y5ATP.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "simd"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/c_standard_library.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/string_h-8NSPKAJK5CXYKBOM5JDJP7KI2.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/string_h-5F8BK464T9ZEN8MT3WS0KNB71.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "string_h"
   },
   {
     "clangModuleMapPath" : "\/Library\/Developer\/CommandLineTools\/SDKs\/MacOSX27.2.sdk\/usr\/include\/DarwinFoundation2.modulemap",
-    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/WifiDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/sys_types-1ZNNRV0T3E1J8XD88I3YPN2XP.pcm",
+    "clangModulePath" : "\/Users\/chinmay\/CodeBase\/FilesDrop\/mac\/.build\/out\/SDKExplicitPrecompiledModules\/sys_types-F1P9VR7HCUCQN69WVMXQ03ROP.pcm",
     "isBridgingHeaderDependency" : false,
     "isFramework" : false,
     "moduleName" : "sys_types"

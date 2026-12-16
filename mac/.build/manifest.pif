@@ -1,15 +1,15 @@
 [
   {
     "contents" : {
-      "guid" : "Workspace:/Users/chinmay/CodeBase/WifiDrop/mac",
+      "guid" : "Workspace:/Users/chinmay/CodeBase/FilesDrop/mac",
       "name" : "WifiDrop",
-      "path" : "/Users/chinmay/CodeBase/WifiDrop/mac",
+      "path" : "/Users/chinmay/CodeBase/FilesDrop/mac",
       "projects" : [
-        "7801588a7135a77fc5cf1a9da189549bc0fedd0ba5059cec72580ed43c19075f",
-        "bb10618b9faf17e6527a3c04498fc5ae56986b8d12146433db9489188f603cf9"
+        "d615ef9220c44ce4f6997c73467c2f9809a5ac4de3083537e05ac266198cd6ec",
+        "f99c0ccfa158745e4ce4bb058fba6e61736cab956c3df758908822516e369a6b"
       ]
     },
-    "signature" : "926c522510b62d3f2d8ea0d6a022f7341bf6dff9b75a8abbddf20bcb821d96ba",
+    "signature" : "507c09b4212001fa4e27fe700ee082dfd1c98abff5f03355b8dc3b44dedefa55",
     "type" : "workspace"
   },
   {
@@ -248,8 +248,8 @@
               }
             ],
             "guid" : "PACKAGE:mac::MAINGROUP::REF_2",
-            "name" : "/Users/chinmay/CodeBase/WifiDrop/mac/Sources/WifiDrop",
-            "path" : "/Users/chinmay/CodeBase/WifiDrop/mac/Sources/WifiDrop",
+            "name" : "/Users/chinmay/CodeBase/FilesDrop/mac/Sources/WifiDrop",
+            "path" : "/Users/chinmay/CodeBase/FilesDrop/mac/Sources/WifiDrop",
             "sourceTree" : "<absolute>",
             "type" : "group"
           },
@@ -305,8 +305,8 @@
               }
             ],
             "guid" : "PACKAGE:mac::MAINGROUP::REF_3",
-            "name" : "/Users/chinmay/CodeBase/WifiDrop/mac/Sources/WifiDrop",
-            "path" : "/Users/chinmay/CodeBase/WifiDrop/mac/Sources/WifiDrop",
+            "name" : "/Users/chinmay/CodeBase/FilesDrop/mac/Sources/WifiDrop",
+            "path" : "/Users/chinmay/CodeBase/FilesDrop/mac/Sources/WifiDrop",
             "sourceTree" : "<absolute>",
             "type" : "group"
           }
@@ -318,8 +318,8 @@
         "type" : "group"
       },
       "guid" : "PACKAGE:mac",
-      "path" : "/Users/chinmay/CodeBase/WifiDrop/mac/Package.swift",
-      "projectDirectory" : "/Users/chinmay/CodeBase/WifiDrop/mac",
+      "path" : "/Users/chinmay/CodeBase/FilesDrop/mac/Package.swift",
+      "projectDirectory" : "/Users/chinmay/CodeBase/FilesDrop/mac",
       "projectIsPackage" : "true",
       "projectName" : "WifiDrop",
       "targets" : [
@@ -328,7 +328,7 @@
         "1199b37efb073be342de6ebfbe6766c9fa5c734123e22beb0163fd92c23fae56"
       ]
     },
-    "signature" : "7801588a7135a77fc5cf1a9da189549bc0fedd0ba5059cec72580ed43c19075f",
+    "signature" : "d615ef9220c44ce4f6997c73467c2f9809a5ac4de3083537e05ac266198cd6ec",
     "type" : "project"
   },
   {
@@ -828,8 +828,8 @@
         "type" : "group"
       },
       "guid" : "AGGREGATE",
-      "path" : "/Users/chinmay/CodeBase/WifiDrop/mac/Package.swift",
-      "projectDirectory" : "/Users/chinmay/CodeBase/WifiDrop/mac",
+      "path" : "/Users/chinmay/CodeBase/FilesDrop/mac/Package.swift",
+      "projectDirectory" : "/Users/chinmay/CodeBase/FilesDrop/mac",
       "projectIsPackage" : "true",
       "projectName" : "Aggregate",
       "targets" : [
@@ -837,7 +837,7 @@
         "93758c2ae7b51780427d230fcd8c09843207f40847398f45f66a694c301e04e1"
       ]
     },
-    "signature" : "bb10618b9faf17e6527a3c04498fc5ae56986b8d12146433db9489188f603cf9",
+    "signature" : "f99c0ccfa158745e4ce4bb058fba6e61736cab956c3df758908822516e369a6b",
     "type" : "project"
   },
   {

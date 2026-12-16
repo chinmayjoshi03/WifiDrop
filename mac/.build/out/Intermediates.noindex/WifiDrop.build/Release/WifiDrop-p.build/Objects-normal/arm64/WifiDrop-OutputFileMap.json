@@ -1,41 +1,41 @@
 {
   "" : {
-    "const-values" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.swiftconstvalues",
-    "dependencies" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.d",
-    "diagnostics" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.dia",
-    "emit-module-dependencies" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary-emit-module.d",
-    "emit-module-diagnostics" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary-emit-module.dia",
-    "pch" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary-Bridging-header.pch",
-    "swift-dependencies" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.swiftdeps"
+    "const-values" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.swiftconstvalues",
+    "dependencies" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.d",
+    "diagnostics" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.dia",
+    "emit-module-dependencies" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary-emit-module.dia",
+    "pch" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.swiftdeps"
   },
-  "/Users/chinmay/CodeBase/WifiDrop/mac/Sources/WifiDrop/AppModel.swift" : {
+  "/Users/chinmay/CodeBase/FilesDrop/mac/Sources/WifiDrop/AppModel.swift" : {
     "index-unit-output-path" : "/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/AppModel.o",
-    "llvm-bc" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/AppModel.bc",
-    "object" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/AppModel.o"
+    "llvm-bc" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/AppModel.bc",
+    "object" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/AppModel.o"
   },
-  "/Users/chinmay/CodeBase/WifiDrop/mac/Sources/WifiDrop/HTTP.swift" : {
+  "/Users/chinmay/CodeBase/FilesDrop/mac/Sources/WifiDrop/HTTP.swift" : {
     "index-unit-output-path" : "/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/HTTP.o",
-    "llvm-bc" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/HTTP.bc",
-    "object" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/HTTP.o"
+    "llvm-bc" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/HTTP.bc",
+    "object" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/HTTP.o"
   },
-  "/Users/chinmay/CodeBase/WifiDrop/mac/Sources/WifiDrop/Pairing.swift" : {
+  "/Users/chinmay/CodeBase/FilesDrop/mac/Sources/WifiDrop/Pairing.swift" : {
     "index-unit-output-path" : "/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Pairing.o",
-    "llvm-bc" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Pairing.bc",
-    "object" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Pairing.o"
+    "llvm-bc" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Pairing.bc",
+    "object" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Pairing.o"
   },
-  "/Users/chinmay/CodeBase/WifiDrop/mac/Sources/WifiDrop/Sender.swift" : {
+  "/Users/chinmay/CodeBase/FilesDrop/mac/Sources/WifiDrop/Sender.swift" : {
     "index-unit-output-path" : "/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Sender.o",
-    "llvm-bc" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Sender.bc",
-    "object" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Sender.o"
+    "llvm-bc" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Sender.bc",
+    "object" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Sender.o"
   },
-  "/Users/chinmay/CodeBase/WifiDrop/mac/Sources/WifiDrop/Server.swift" : {
+  "/Users/chinmay/CodeBase/FilesDrop/mac/Sources/WifiDrop/Server.swift" : {
     "index-unit-output-path" : "/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Server.o",
-    "llvm-bc" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Server.bc",
-    "object" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Server.o"
+    "llvm-bc" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Server.bc",
+    "object" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/Server.o"
   },
-  "/Users/chinmay/CodeBase/WifiDrop/mac/Sources/WifiDrop/WifiDropApp.swift" : {
+  "/Users/chinmay/CodeBase/FilesDrop/mac/Sources/WifiDrop/WifiDropApp.swift" : {
     "index-unit-output-path" : "/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDropApp.o",
-    "llvm-bc" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDropApp.bc",
-    "object" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDropApp.o"
+    "llvm-bc" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDropApp.bc",
+    "object" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDropApp.o"
   }
 }

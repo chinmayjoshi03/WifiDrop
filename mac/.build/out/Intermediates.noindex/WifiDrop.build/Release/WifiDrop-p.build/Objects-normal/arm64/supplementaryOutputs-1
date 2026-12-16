@@ -1,11 +1,11 @@
 {
-  "/Users/chinmay/CodeBase/WifiDrop/mac/Sources/WifiDrop/AppModel.swift" : {
-    "abi-baseline-json" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop.abi.json",
-    "const-values" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.swiftconstvalues",
-    "dependencies" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.d",
-    "diagnostics" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.dia",
-    "swiftdoc" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop.swiftdoc",
-    "swiftmodule" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop.swiftmodule",
-    "swiftsourceinfo" : "/Users/chinmay/CodeBase/WifiDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop.swiftsourceinfo"
+  "/Users/chinmay/CodeBase/FilesDrop/mac/Sources/WifiDrop/AppModel.swift" : {
+    "abi-baseline-json" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop.abi.json",
+    "const-values" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.swiftconstvalues",
+    "dependencies" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.d",
+    "diagnostics" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop-primary.dia",
+    "swiftdoc" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop.swiftdoc",
+    "swiftmodule" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop.swiftmodule",
+    "swiftsourceinfo" : "/Users/chinmay/CodeBase/FilesDrop/mac/.build/out/Intermediates.noindex/WifiDrop.build/Release/WifiDrop-p.build/Objects-normal/arm64/WifiDrop.swiftsourceinfo"
   }
 }
